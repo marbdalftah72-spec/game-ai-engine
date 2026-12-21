@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "game-ai-engine"
+version = "0.1.0"
+description = "Dependency-free game AI toolkit: pathfinding, search, MCTS, behaviour trees, steering, GOAP, fuzzy logic, evolution and more"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Ammar (AI Engineer)" }]
+dependencies = []
+
+[project.scripts]
+game-ai = "game_ai_engine.cli:main"
+
+[tool.setuptools]
+packages = ["game_ai_engine"]
